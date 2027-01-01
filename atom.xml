@@ -2,21 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 
   <title><![CDATA[A. H. Gorton]]></title>
-  <link href="actongorton.com/atom.xml" rel="self"/>
-  <link href="actongorton.com/"/>
+  <link href="https://actongorton.github.io/atom.xml" rel="self"/>
+  <link href="https://actongorton.github.io/"/>
   <updated>2017-05-31T17:22:52-05:00</updated>
-  <id>actongorton.com/</id>
+  <id>https://actongorton.github.io/</id>
   <author>
-    <name><![CDATA[]]></name>
+    <name><![CDATA[A. H. Gorton]]></name>
     
   </author>
   <generator uri="http://www.mweb.im/">MWeb</generator>
   
   <entry>
     <title type="html"><![CDATA[Visualizing Tango Tablet Data with Mozilla A-Frame VR Platform]]></title>
-    <link href="actongorton.com/14936575079996.html"/>
+    <link href="https://actongorton.github.io/14936575079996.html"/>
     <updated>2017-05-01T11:51:47-05:00</updated>
-    <id>actongorton.com/14936575079996.html</id>
+    <id>https://actongorton.github.io/14936575079996.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14936575079996/experimental%20data%20viz%20tango.jpg" alt="experimental data viz tango"/></p>
 
@@ -37,9 +37,9 @@
   
   <entry>
     <title type="html"><![CDATA[Base Flood Elevation Mapping]]></title>
-    <link href="actongorton.com/14936723019643.html"/>
+    <link href="https://actongorton.github.io/14936723019643.html"/>
     <updated>2017-05-01T15:58:21-05:00</updated>
-    <id>actongorton.com/14936723019643.html</id>
+    <id>https://actongorton.github.io/14936723019643.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14936723019643/bfe.jpg" alt="bfe"/></p>
 
@@ -56,9 +56,9 @@
   
   <entry>
     <title type="html"><![CDATA[Visualizing the Frequency of Ethanol Spills]]></title>
-    <link href="actongorton.com/14937388072413.html"/>
+    <link href="https://actongorton.github.io/14937388072413.html"/>
     <updated>2017-05-02T10:26:47-05:00</updated>
-    <id>actongorton.com/14937388072413.html</id>
+    <id>https://actongorton.github.io/14937388072413.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14937388072413/ethanol-accidents.jpg" alt="ethanol-accidents"/></p>
 
@@ -77,9 +77,9 @@
   
   <entry>
     <title type="html"><![CDATA[Visualizing WTO Exports for Proposed Trans-Pacific Partnership (TPP)]]></title>
-    <link href="actongorton.com/14933974907979.html"/>
+    <link href="https://actongorton.github.io/14933974907979.html"/>
     <updated>2017-04-28T11:38:10-05:00</updated>
-    <id>actongorton.com/14933974907979.html</id>
+    <id>https://actongorton.github.io/14933974907979.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14933974907979/wto-exports.jpg" alt="wto-exports"/></p>
 
@@ -94,9 +94,9 @@
   
   <entry>
     <title type="html"><![CDATA[Property Record Search Database]]></title>
-    <link href="actongorton.com/14933973834140.html"/>
+    <link href="https://actongorton.github.io/14933973834140.html"/>
     <updated>2017-04-28T11:36:23-05:00</updated>
-    <id>actongorton.com/14933973834140.html</id>
+    <id>https://actongorton.github.io/14933973834140.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14933973834140/property_record_search.jpg" alt="property_record_search"/></p>
 
@@ -111,9 +111,9 @@
   
   <entry>
     <title type="html"><![CDATA[Uncovering Multiple Homeowner Exemptions Claims]]></title>
-    <link href="actongorton.com/14933971896138.html"/>
+    <link href="https://actongorton.github.io/14933971896138.html"/>
     <updated>2017-04-28T11:33:09-05:00</updated>
-    <id>actongorton.com/14933971896138.html</id>
+    <id>https://actongorton.github.io/14933971896138.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14933971896138/homestead_exemptions.jpg" alt="homestead_exemptions"/></p>
 
@@ -134,9 +134,9 @@
   
   <entry>
     <title type="html"><![CDATA[Visually Exploring GMO Petitions]]></title>
-    <link href="actongorton.com/14933970909659.html"/>
+    <link href="https://actongorton.github.io/14933970909659.html"/>
     <updated>2017-04-28T11:31:30-05:00</updated>
-    <id>actongorton.com/14933970909659.html</id>
+    <id>https://actongorton.github.io/14933970909659.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14933970909659/gmo-petitions.jpg" alt="gmo-petitions"/><br/>
 This is an interactive graphic showing a breakdown of GMO petitions submitted by agriculture companies to the USDA.</p>
@@ -150,9 +150,9 @@ This is an interactive graphic showing a breakdown of GMO petitions submitted by
   
   <entry>
     <title type="html"><![CDATA[Ethanol Capacity]]></title>
-    <link href="actongorton.com/14933969583579.html"/>
+    <link href="https://actongorton.github.io/14933969583579.html"/>
     <updated>2017-04-28T11:29:18-05:00</updated>
-    <id>actongorton.com/14933969583579.html</id>
+    <id>https://actongorton.github.io/14933969583579.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14933969583579/ethanol-capacity.jpg" alt="ethanol-capacity"/></p>
 
@@ -167,9 +167,9 @@ This is an interactive graphic showing a breakdown of GMO petitions submitted by
   
   <entry>
     <title type="html"><![CDATA[Restaurant Inspection Score Database]]></title>
-    <link href="actongorton.com/14933967157419.html"/>
+    <link href="https://actongorton.github.io/14933967157419.html"/>
     <updated>2017-04-28T11:25:15-05:00</updated>
-    <id>actongorton.com/14933967157419.html</id>
+    <id>https://actongorton.github.io/14933967157419.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14933967157419/food_health_inspections.jpg" alt="food_health_inspections"/></p>
 
@@ -186,9 +186,9 @@ This is an interactive graphic showing a breakdown of GMO petitions submitted by
   
   <entry>
     <title type="html"><![CDATA[3D Communities]]></title>
-    <link href="actongorton.com/14933964493497.html"/>
+    <link href="https://actongorton.github.io/14933964493497.html"/>
     <updated>2017-04-28T11:20:49-05:00</updated>
-    <id>actongorton.com/14933964493497.html</id>
+    <id>https://actongorton.github.io/14933964493497.html</id>
     <content type="html"><![CDATA[
 <p style="text-align: center;">
 <iframe src="https://www.youtube.com/embed/VFPOji14L1I?rel=0&amp;controls=0" frameborder="0" allowfullscreen="" style="width: auto; min-width: 500px; height: 300px;"></iframe></p>
@@ -202,9 +202,9 @@ This is an interactive graphic showing a breakdown of GMO petitions submitted by
   
   <entry>
     <title type="html"><![CDATA[2014 Fire Maps]]></title>
-    <link href="actongorton.com/14933963633578.html"/>
+    <link href="https://actongorton.github.io/14933963633578.html"/>
     <updated>2017-04-28T11:19:23-05:00</updated>
-    <id>actongorton.com/14933963633578.html</id>
+    <id>https://actongorton.github.io/14933963633578.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14933963633578/champaign-urbana-fires.jpg" alt="champaign-urbana-fires"/><br/>
 <img src="media/14933963633578/fire_incidents_campus.jpg" alt="fire_incidents_campus"/></p>
@@ -222,9 +222,9 @@ This is an interactive graphic showing a breakdown of GMO petitions submitted by
   
   <entry>
     <title type="html"><![CDATA[2014 Illinois Campaign Contributions]]></title>
-    <link href="actongorton.com/14916791274929.html"/>
+    <link href="https://actongorton.github.io/14916791274929.html"/>
     <updated>2017-04-08T14:18:47-05:00</updated>
-    <id>actongorton.com/14916791274929.html</id>
+    <id>https://actongorton.github.io/14916791274929.html</id>
     <content type="html"><![CDATA[
 <p><img src="media/14916791274929/campaign_contributions.jpg" alt="campaign_contributions"/></p>
 
